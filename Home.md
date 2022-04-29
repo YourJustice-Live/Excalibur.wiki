@@ -1,4 +1,3 @@
-Welcome to the Excalibur wiki!
 
 ## Changelog
 
