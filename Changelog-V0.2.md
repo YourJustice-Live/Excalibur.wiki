@@ -1,4 +1,4 @@
-## Free Effects
+## Support for Custom Effects
 ### V0.1
 
 **Input: Effects as part of the rule object**
@@ -40,3 +40,11 @@
 
 	RuleEffect(uint256 indexed id, bool direction, int8 value, string name)
 
+
+## Support for Custom Reputation Domains
+
+**Event For Opinion Changes**
+
+event OpinionChange(uint256 chainId, address indexed contractAddr, uint256 indexed tokenId, string domain, DataTypes.Rating rating, uint256 score);
+
+ * Implemented in Avatar & Jurisdiction Contracts
