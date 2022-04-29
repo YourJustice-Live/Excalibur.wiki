@@ -1,4 +1,4 @@
-# Free Effects
+## Free Effects
 ### V0.1
 
 **Input: Effects as part of the rule object**
