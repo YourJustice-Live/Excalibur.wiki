@@ -3,6 +3,11 @@
     /// Get Token ID by Address
     function tokenByAddress(address owner) external view returns (uint256);
 
+## Map Multiple Addresses to an Avatar 
+    
+    /// Map Account to Existing Token
+    function tokenOwnerAdd(address owner, uint256 tokenId) external onlyOwner;
+
 
 ## Get Members By Role
 
