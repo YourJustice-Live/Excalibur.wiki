@@ -1,3 +1,9 @@
+## Avatar Address Lookup
+
+    /// Get Token ID by Address
+    function tokenByAddress(address owner) external view returns (uint256);
+
+
 ## Get Members By Role
 
 Returns an array of Unique Members for a specified Role
