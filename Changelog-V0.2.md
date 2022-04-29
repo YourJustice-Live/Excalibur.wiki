@@ -65,7 +65,7 @@ Returns an array of Unique Members for a specified Role
 
 ## Support for Custom Reputation Domains
 
-**Event For Opinion Changes**
+**Event For Opinion Changes w/Crosschain Support**
 
 	event OpinionChange(uint256 chainId, address indexed contractAddr, uint256 indexed tokenId, string domain, DataTypes.Rating rating, uint256 score);
 
