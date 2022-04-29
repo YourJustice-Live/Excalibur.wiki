@@ -1,5 +1,16 @@
+## Get Members By Role
+
+Returns an array of Unique Members for a specified Role
+
+    /// Unique Members Addresses
+    function uniqueRoleMembers(string memory role) external view returns (address[] memory);
+
+    /// Unique Members Count (w/Token)
+    function uniqueRoleMembersCount(string memory role) external view returns (uint256);    
+
+
 ## Support for Custom Effects
-### V0.1
+### in V0.1
 
 **Input: Effects as part of the rule object**
 
@@ -22,7 +33,7 @@
 
 	emit RuleEffects(id, rule.effects.environmental, rule.effects.personal, rule.effects.social, rule.effects.professional);	
 	
-### V0.2
+### in V0.2
 
 **Input: Effects as a Separate Array**
 
