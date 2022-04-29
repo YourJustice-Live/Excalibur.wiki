@@ -67,6 +67,6 @@ Returns an array of Unique Members for a specified Role
 
 **Event For Opinion Changes**
 
-event OpinionChange(uint256 chainId, address indexed contractAddr, uint256 indexed tokenId, string domain, DataTypes.Rating rating, uint256 score);
+	event OpinionChange(uint256 chainId, address indexed contractAddr, uint256 indexed tokenId, string domain, DataTypes.Rating rating, uint256 score);
 
  * Implemented in Avatar & Jurisdiction Contracts
